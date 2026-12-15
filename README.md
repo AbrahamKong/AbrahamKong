@@ -3,7 +3,7 @@
 **Knowledge Engineer who builds data pipelines and evaluation workflows that keep content, and the AI systems built on it, accurate and safe.**
 
 - 🎯 **Looking for:** Content / Knowledge Engineer · AI Evaluation · Data Quality roles
-- 💼 **Now:** Content Analyst & Knowledge Engineer at Yahoo (since 2020): large-scale content extraction, PII auditing, ML model calibration
+- 💼 **Now:** Content Analyst & Knowledge Engineer (since 2020): large-scale content extraction, PII auditing, ML model calibration
 - 🎓 **Education:** MS Software Engineering (Data Science), San José State University
 - 🛠 **Tools:** Python · SQL · JavaScript · XPath · Regex · scikit-learn · PyTorch · LLM evaluation
 
